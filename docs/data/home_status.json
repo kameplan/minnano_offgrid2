@@ -7,7 +7,7 @@
     "attic": {
       "humidity": 60,
       "label": "小屋裏",
-      "temperature": 23.6
+      "temperature": 23.5
     },
     "floor1": {
       "humidity": 48,
@@ -26,14 +26,14 @@
     }
   },
   "grid": {
-    "power_w": -47,
-    "status": "selling"
+    "power_w": 10,
+    "status": "buying"
   },
   "home": {
-    "power_w": 155
+    "power_w": 211
   },
   "solar": {
-    "power_w": 432
+    "power_w": 435
   },
-  "updated_at": "2026-12-05T07:34:00.066567+09:00"
+  "updated_at": "2026-12-05T07:35:00.066340+09:00"
 }
