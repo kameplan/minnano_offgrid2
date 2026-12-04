@@ -22,18 +22,18 @@
     "outdoor": {
       "humidity": 0,
       "label": "外気",
-      "temperature": 16.6
+      "temperature": 16.5
     }
   },
   "grid": {
-    "power_w": -22,
+    "power_w": -73,
     "status": "selling"
   },
   "home": {
-    "power_w": 430
+    "power_w": 405
   },
   "solar": {
-    "power_w": 692
+    "power_w": 705
   },
-  "updated_at": "2026-12-04T14:44:00.065462+09:00"
+  "updated_at": "2026-12-04T14:45:00.065221+09:00"
 }
