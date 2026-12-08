@@ -1,7 +1,7 @@
 {
   "battery": {
     "remaining_kwh": 0,
-    "soc_percent": 22
+    "soc_percent": 23
   },
   "climate": {
     "attic": {
@@ -26,14 +26,14 @@
     }
   },
   "grid": {
-    "power_w": 28,
+    "power_w": 21,
     "status": "buying"
   },
   "home": {
-    "power_w": 1656
+    "power_w": 1606
   },
   "solar": {
-    "power_w": 2641
+    "power_w": 2644
   },
-  "updated_at": "2026-12-08T11:06:00.064998+09:00"
+  "updated_at": "2026-12-08T11:07:00.065692+09:00"
 }
