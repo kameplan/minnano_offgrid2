@@ -15,25 +15,25 @@
       "temperature": 21.5
     },
     "floor2": {
-      "humidity": 59,
+      "humidity": 58,
       "label": "2F",
       "temperature": 23.1
     },
     "outdoor": {
       "humidity": 0,
       "label": "外気",
-      "temperature": 11.5
+      "temperature": 11.7
     }
   },
   "grid": {
-    "power_w": 1037,
+    "power_w": 967,
     "status": "buying"
   },
   "home": {
-    "power_w": 1598
+    "power_w": 1574
   },
   "solar": {
-    "power_w": 561
+    "power_w": 607
   },
-  "updated_at": "2026-12-12T09:52:00.326977+09:00"
+  "updated_at": "2026-12-12T09:53:00.341811+09:00"
 }
