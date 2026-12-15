@@ -10,7 +10,7 @@
       "temperature": 20.9
     },
     "floor1": {
-      "humidity": 51,
+      "humidity": 52,
       "label": "1F",
       "temperature": 22.3
     },
@@ -35,5 +35,5 @@
   "solar": {
     "power_w": 0
   },
-  "updated_at": "2026-12-15T21:19:00.344509+09:00"
+  "updated_at": "2026-12-15T21:20:00.342466+09:00"
 }
