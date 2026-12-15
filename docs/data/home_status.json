@@ -10,9 +10,9 @@
       "temperature": 20.8
     },
     "floor1": {
-      "humidity": 52,
+      "humidity": 51,
       "label": "1F",
-      "temperature": 23.6
+      "temperature": 23.7
     },
     "floor2": {
       "humidity": 58,
@@ -26,14 +26,14 @@
     }
   },
   "grid": {
-    "power_w": 1085,
+    "power_w": 1124,
     "status": "buying"
   },
   "home": {
-    "power_w": 1474
+    "power_w": 1440
   },
   "solar": {
-    "power_w": 389
+    "power_w": 316
   },
-  "updated_at": "2026-12-15T14:59:00.343793+09:00"
+  "updated_at": "2026-12-15T15:00:00.343652+09:00"
 }
