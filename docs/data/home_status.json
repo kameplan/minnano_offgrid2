@@ -7,7 +7,7 @@
     "attic": {
       "humidity": 64,
       "label": "小屋裏",
-      "temperature": 21
+      "temperature": 20.9
     },
     "floor1": {
       "humidity": 49,
@@ -15,7 +15,7 @@
       "temperature": 20.3
     },
     "floor2": {
-      "humidity": 57,
+      "humidity": 56,
       "label": "2F",
       "temperature": 21.2
     },
@@ -26,14 +26,14 @@
     }
   },
   "grid": {
-    "power_w": 86,
+    "power_w": 11,
     "status": "buying"
   },
   "home": {
-    "power_w": 276
+    "power_w": 207
   },
   "solar": {
-    "power_w": 187
+    "power_w": 223
   },
-  "updated_at": "2026-12-19T07:39:00.342916+09:00"
+  "updated_at": "2026-12-19T07:40:00.342993+09:00"
 }
