@@ -1,13 +1,13 @@
 {
   "battery": {
     "remaining_kwh": 0,
-    "soc_percent": 44
+    "soc_percent": 46
   },
   "climate": {
     "attic": {
       "humidity": 64,
       "label": "小屋裏",
-      "temperature": 21
+      "temperature": 21.1
     },
     "floor1": {
       "humidity": 50,
@@ -30,10 +30,10 @@
     "status": "buying"
   },
   "home": {
-    "power_w": 314
+    "power_w": 326
   },
   "solar": {
-    "power_w": 1051
+    "power_w": 1013
   },
-  "updated_at": "2026-12-19T11:49:00.343646+09:00"
+  "updated_at": "2026-12-19T11:50:00.343516+09:00"
 }
