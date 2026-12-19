@@ -5,7 +5,7 @@
   },
   "climate": {
     "attic": {
-      "humidity": 65,
+      "humidity": 64,
       "label": "小屋裏",
       "temperature": 20.9
     },
@@ -22,18 +22,18 @@
     "outdoor": {
       "humidity": 0,
       "label": "外気",
-      "temperature": 10.5
+      "temperature": 10.7
     }
   },
   "grid": {
-    "power_w": 47,
+    "power_w": 48,
     "status": "buying"
   },
   "home": {
-    "power_w": 1516
+    "power_w": 1701
   },
   "solar": {
-    "power_w": 1310
+    "power_w": 1332
   },
-  "updated_at": "2026-12-19T10:19:00.344236+09:00"
+  "updated_at": "2026-12-19T10:20:00.343735+09:00"
 }
