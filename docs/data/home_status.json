@@ -12,7 +12,7 @@
     "floor1": {
       "humidity": 52,
       "label": "1F",
-      "temperature": 21.9
+      "temperature": 22
     },
     "floor2": {
       "humidity": 56,
@@ -22,7 +22,7 @@
     "outdoor": {
       "humidity": 0,
       "label": "外気",
-      "temperature": 8.6
+      "temperature": 8.8
     }
   },
   "grid": {
@@ -30,10 +30,10 @@
     "status": "buying"
   },
   "home": {
-    "power_w": 1381
+    "power_w": 1421
   },
   "solar": {
-    "power_w": 2239
+    "power_w": 2247
   },
-  "updated_at": "2026-12-22T13:19:00.344721+09:00"
+  "updated_at": "2026-12-22T13:20:00.343508+09:00"
 }
