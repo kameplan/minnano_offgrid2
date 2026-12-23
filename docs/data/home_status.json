@@ -1,7 +1,7 @@
 {
   "battery": {
     "remaining_kwh": 0,
-    "soc_percent": 0
+    "soc_percent": 1
   },
   "climate": {
     "attic": {
@@ -15,9 +15,9 @@
       "temperature": 20.1
     },
     "floor2": {
-      "humidity": 57,
+      "humidity": 56,
       "label": "2F",
-      "temperature": 22.3
+      "temperature": 22.2
     },
     "outdoor": {
       "humidity": 0,
@@ -26,14 +26,14 @@
     }
   },
   "grid": {
-    "power_w": 0,
+    "power_w": 11,
     "status": "buying"
   },
   "home": {
     "power_w": 286
   },
   "solar": {
-    "power_w": 689
+    "power_w": 687
   },
-  "updated_at": "2026-12-23T13:29:00.343134+09:00"
+  "updated_at": "2026-12-23T13:30:00.343625+09:00"
 }
