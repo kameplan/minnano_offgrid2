@@ -26,14 +26,14 @@
     }
   },
   "grid": {
-    "power_w": 2,
+    "power_w": 13,
     "status": "buying"
   },
   "home": {
-    "power_w": 353
+    "power_w": 362
   },
   "solar": {
-    "power_w": 463
+    "power_w": 460
   },
-  "updated_at": "2026-12-26T08:00:00.342772+09:00"
+  "updated_at": "2026-12-26T08:01:00.343676+09:00"
 }
