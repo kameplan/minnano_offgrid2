@@ -22,7 +22,7 @@
     "outdoor": {
       "humidity": 0,
       "label": "外気",
-      "temperature": 2.9
+      "temperature": 2.7
     }
   },
   "grid": {
@@ -35,5 +35,5 @@
   "solar": {
     "power_w": 0
   },
-  "updated_at": "2027-01-02T01:39:00.343477+09:00"
+  "updated_at": "2027-01-02T01:40:00.344263+09:00"
 }
